@@ -1,6 +1,6 @@
 # Gabriela Nascimento 
 
-🎓 Graduanda em Ciência da Computação na FAESA, atualmente no 4º período.
+Graduanda em Ciência da Computação na FAESA, atualmente no 4º período.
 
 ## Sobre mim
 
