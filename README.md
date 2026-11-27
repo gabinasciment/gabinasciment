@@ -27,27 +27,29 @@ IA          Protótipos com IA → LLMs em aplicações → agentes
 <img src="assets/h-tech.svg" height="40" alt="Tecnologias">
 
 **Uso nos meus projetos**
-
-![Java](https://img.shields.io/badge/Java-68002C?style=for-the-badge&logo=openjdk&logoColor=FFF8D5)
-![HTML5](https://img.shields.io/badge/HTML5-E098AC?style=for-the-badge&logo=html5&logoColor=441910)
-![CSS3](https://img.shields.io/badge/CSS3-A6C9DD?style=for-the-badge&logo=css3&logoColor=441910)
-![JavaScript](https://img.shields.io/badge/JavaScript-FFF8D5?style=for-the-badge&logo=javascript&logoColor=441910)
-![Oracle](https://img.shields.io/badge/Oracle-441910?style=for-the-badge&logo=oracle&logoColor=FFF8D5)
-![Python](https://img.shields.io/badge/Python-441910?style=for-the-badge&logo=python&logoColor=FFF8D5)
-![Power BI](https://img.shields.io/badge/Power%20BI-FFF8D5?style=for-the-badge&logo=powerbi&logoColor=441910)
+<p>
+  <img src="assets/badges/java.svg" height="32" alt="Java">
+  <img src="assets/badges/html5.svg" height="32" alt="HTML5">
+  <img src="assets/badges/css3.svg" height="32" alt="CSS3">
+  <img src="assets/badges/javascript.svg" height="32" alt="JavaScript">
+  <img src="assets/badges/oracle.svg" height="32" alt="Oracle">
+</p>
 
 
 **Estudando agora**
-
-![AI Builder](https://img.shields.io/badge/AI%20Builder-Lovable-441910?style=for-the-badge&labelColor=68002C)
-![DIO](https://img.shields.io/badge/DIO-HTML%20%C2%B7%20Java-441910?style=for-the-badge&labelColor=E098AC)
+<p>
+  <img src="assets/badges/ai-builder.svg" height="32" alt="AI Builder com Lovable">
+  <img src="assets/badges/dio.svg" height="32" alt="DIO: Formações HTML e Java">
+</p>
 
 **Ferramentas**
 
-![Git](https://img.shields.io/badge/Git-441910?style=for-the-badge&logo=git&logoColor=E098AC)
-![GitHub](https://img.shields.io/badge/GitHub-441910?style=for-the-badge&logo=github&logoColor=E098AC)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-441910?style=for-the-badge&logo=intellijidea&logoColor=E098AC)
-![VS Code](https://img.shields.io/badge/VS%20Code-441910?style=for-the-badge&logo=visualstudiocode&logoColor=E098AC)
+<p>
+  <img src="assets/badges/git.svg" height="32" alt="Git">
+  <img src="assets/badges/github.svg" height="32" alt="GitHub">
+  <img src="assets/badges/intellij.svg" height="32" alt="IntelliJ IDEA">
+  <img src="assets/badges/vscode.svg" height="32" alt="VS Code">
+</p>
 
 <img src="assets/h-projetos.svg" height="40" alt="Projetos em destaque">
 
@@ -69,8 +71,10 @@ IA          Protótipos com IA → LLMs em aplicações → agentes
 
 <img src="assets/h-contato.svg" height="40" alt="Vamos conversar">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-68002C?style=for-the-badge&logo=linkedin&logoColor=FFF8D5)](https://www.linkedin.com/in/gabrielanasciment/)
-[![Gmail](https://img.shields.io/badge/Gmail-E098AC?style=for-the-badge&logo=gmail&logoColor=441910)](mailto:gnascimento.cs@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/gabrielanasciment/"><img src="assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
+  <a href="mailto:gnascimento.cs@gmail.com"><img src="assets/badges/gmail.svg" height="32" alt="Gmail"></a>
+</p>
 
 Aberta a trocas sobre Java, front-end e IA, projetos em grupo e oportunidades em desenvolvimento.
 
