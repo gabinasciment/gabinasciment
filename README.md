@@ -1,60 +1,77 @@
-# Gabriela Nascimento 
+<img src="assets/banner.svg" width="100%" alt="Gabriela Nascimento · Ciência da Computação na FAESA · Full Stack em construção, Java e IA aplicada">
 
-Graduanda em Ciência da Computação na FAESA, atualmente no 4º período.
+**Estudante de Ciência da Computação na FAESA 4 período · construindo uma carreira com foco em Full Stack Java Developer  IA .**
 
-## Sobre mim
+Gosto de transformar problemas reais em software que funciona: da tela que a pessoa usa até o back-end que sustenta tudo, com IA onde ela realmente ajuda. Quero começar pelo front-end, usar Java no back-end e, mais pra frente, atuar com bancos e fintechs.
 
-Sou estudante de Ciência da Computação e estou construindo minha trajetória na área de tecnologia por meio dos estudos, de projetos acadêmicos e de experiências profissionais.
+Meu interesse por tecnologia começou no ensino médio, no curso técnico em Eletrotécnica do IFES. Atualmente, sigo aprendendo do jeito que mais funciona para mim: **praticando e publicando projetos aqui**.
 
-Meu interesse por tecnologia surgiu durante o ensino médio no IFES, onde tive a oportunidade de participar de projetos e conhecer diferentes aplicações tecnológicas. Desde então, venho ampliando meus conhecimentos por meio da graduação, de estudos e de projetos acadêmicos.
+<img src="assets/divider.svg" width="100%" alt="">
 
-Atualmente, direciono meus estudos para a programação, com o objetivo de aprofundar meus conhecimentos em programação orientada a objetos com Java, Python e inteligência artificial. Também tenho interesse em desenvolvimento de software e cibersegurança.
+<img src="assets/h-agora.svg" height="40" alt="Agora estou">
+
+-  Estagiária de Qualidade na **Mindworks**, apoiando rotinas de controle, documentos normativos, melhoria de processos e o uso de IA para dar mais produtividade ao setor
+- Cursando o 4º período de Ciência da Computação na FAESA
+- Estudando nas Formações HTML e Java Developer da DIO
+- Criando protótipos e agentes com IA (AI Builder com Lovable)
+- Organizando a comunidade **Tech Girls FAESA** <!-- [CONFIRMAR] nome oficial: "Mulheres da TI FAESA" ou "Tech Girls FAESA" -->
+
+<img src="assets/h-rumo.svg" height="40" alt="Para onde estou indo">
+
+```
+Front-end   HTML → CSS → JavaScript → React → TypeScript
+Back-end    Java → Spring Boot → APIs REST → microsserviços
+IA          Protótipos com IA → LLMs em aplicações → agentes
+```
+
+<img src="assets/h-tech.svg" height="40" alt="Tecnologias">
+
+**Uso nos meus projetos**
+
+![Java](https://img.shields.io/badge/Java-68002C?style=for-the-badge&logo=openjdk&logoColor=FFF8D5)
+![HTML5](https://img.shields.io/badge/HTML5-E098AC?style=for-the-badge&logo=html5&logoColor=441910)
+![CSS3](https://img.shields.io/badge/CSS3-A6C9DD?style=for-the-badge&logo=css3&logoColor=441910)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFF8D5?style=for-the-badge&logo=javascript&logoColor=441910)
+![Oracle](https://img.shields.io/badge/Oracle-441910?style=for-the-badge&logo=oracle&logoColor=FFF8D5)
+![Python](https://img.shields.io/badge/Python-441910?style=for-the-badge&logo=python&logoColor=FFF8D5)
+![Power BI](https://img.shields.io/badge/Power%20BI-FFF8D5?style=for-the-badge&logo=powerbi&logoColor=441910)
 
 
-Meu objetivo é continuar desenvolvendo minhas habilidades, fortalecendo minha base em computação e explorando diferentes possibilidades de atuação na tecnologia.
+**Estudando agora**
 
-## 🛠️ Minhas habilidades e ferramentas
+![AI Builder](https://img.shields.io/badge/AI%20Builder-Lovable-441910?style=for-the-badge&labelColor=68002C)
+![DIO](https://img.shields.io/badge/DIO-HTML%20%C2%B7%20Java-441910?style=for-the-badge&labelColor=E098AC)
 
-**Linguagens e desenvolvimento**
+**Ferramentas**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-441910?style=for-the-badge&logo=git&logoColor=E098AC)
+![GitHub](https://img.shields.io/badge/GitHub-441910?style=for-the-badge&logo=github&logoColor=E098AC)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-441910?style=for-the-badge&logo=intellijidea&logoColor=E098AC)
+![VS Code](https://img.shields.io/badge/VS%20Code-441910?style=for-the-badge&logo=visualstudiocode&logoColor=E098AC)
 
-**Versionamento e desenvolvimento**
+<img src="assets/h-projetos.svg" height="40" alt="Projetos em destaque">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<a href="https://github.com/gabinasciment/comparacao-algoritmos-ordenacao"><img src="assets/p-ordenacao.svg" width="100%" alt="Comparação de Algoritmos de Ordenação: ordenação, busca e análise de desempenho em Java"></a>
 
-**Dados, produtividade e inteligência artificial**
+<!-- [CONFIRMAR] link do repositório do quiz: envolver a imagem com <a href="https://github.com/gabinasciment/NOME-DO-REPO">...</a> -->
+<a href="https://github.com/gabinasciment/saberup" ><img src="assets/p-quiz.svg" width="100%" alt="Quiz em Java: quiz com interface gráfica"></a>
 
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![IA](https://img.shields.io/badge/Inteligência%20Artificial-7B61FF?style=for-the-badge)
+<a href="https://github.com/gabinasciment/AdaLovelace"><img src="assets/p-ada.svg" width="100%" alt="Site Ada Lovelace: site educacional em HTML, CSS e JavaScript"></a>
 
-## 📂 Projetos em destaque
+**Também já construí**
 
-🔹 **[Comparação de Algoritmos de Ordenação](https://github.com/gabinasciment/comparacao-algoritmos-ordenacao)**  
-Projeto acadêmico em Java envolvendo algoritmos de ordenação, busca e análise de desempenho.
+- Sistema com banco de dados Oracle
+- Agente de atendimento
+- Agentes de IA para apoiar o setor de Qualidade
+- Sistema de Hotelaria desenvolvido em Java
+- Power BI de  Vendas
+- Tela de Login Pink Mode
 
-🔹 **[Dashboard de Vendas](https://github.com/gabinasciment/Dashboard-de-Vendas-)**  
-Projeto de estudo com Power BI para explorar a visualização e a análise de dados.
+<img src="assets/h-contato.svg" height="40" alt="Vamos conversar">
 
-🔹 **[Site Ada Lovelace](https://github.com/gabinasciment/AdaLovelace)**  
-Projeto educacional de desenvolvimento web utilizando HTML, CSS e JavaScript.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-68002C?style=for-the-badge&logo=linkedin&logoColor=FFF8D5)](https://www.linkedin.com/in/gabrielanasciment/)
+[![Gmail](https://img.shields.io/badge/Gmail-E098AC?style=for-the-badge&logo=gmail&logoColor=441910)](mailto:gnascimento.cs@gmail.com)
 
-## 📊 Meu GitHub
+Aberta a trocas sobre Java, front-end e IA, projetos em grupo e oportunidades em desenvolvimento.
 
-<a href="https://github.com/gabinasciment">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabinasciment&show_icons=true&theme=dracula&hide_border=true" alt="Estatísticas do GitHub da Gabriela"/>
-</a>
-
-## 📫 Onde me encontrar
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielanasciment/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabinasciment)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gnascimento.cs@gmail.com)
-
----
-
-Obrigada pela visita! Fique à vontade para conhecer meus projetos e acompanhar minha jornada de aprendizado.
+<img src="assets/divider.svg" width="100%" alt="">
