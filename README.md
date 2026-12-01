@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Gabriela Nascimento · Ciência da Computação na FAESA · Full Stack em construção, Java e IA aplicada">
 
-**Estudante de Ciência da Computação na FAESA 4 período · construindo uma carreira com foco em Full Stack Java Developer  IA .**
+**Estudante de Ciência da Computação  na FAESA(4° período)   · construindo uma carreira com foco em Full Stack com Java e IA .**
 
-Gosto de transformar problemas reais em software que funciona: da tela que a pessoa usa até o back-end que sustenta tudo, com IA onde ela realmente ajuda. Quero começar pelo front-end, usar Java no back-end e, mais pra frente, atuar com bancos e fintechs.
+Gosto de transformar problemas reais em software que funciona: da tela que a pessoa usa até o back-end que sustenta tudo, com IA onde ela realmente ajuda. Quero começar pelo front-end, usar Java no back-end.
 
 Meu interesse por tecnologia começou no ensino médio, no curso técnico em Eletrotécnica do IFES. Atualmente, sigo aprendendo do jeito que mais funciona para mim: **praticando e publicando projetos aqui**.
 
